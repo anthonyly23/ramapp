@@ -1,0 +1,5 @@
+HOSTNAME=ISCN5CG2430JT5
+PID=59772
+PIPE=\\.\PIPE\bb3bf077-49d3-4b35-8803-34f3893a3080
+LIBRARIES=C:/Users/lyh/.modustoolbox/global/device-db/release-v4.35.0/props.json;C:/mtw3_7/sim/mtb_shared/mtb-dsl-pse8xxgp/release-v1.3.0/props.json;
+USERNAME=lyh

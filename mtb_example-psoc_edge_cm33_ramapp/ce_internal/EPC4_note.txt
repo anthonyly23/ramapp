@@ -1,0 +1,1 @@
+> **Note :** This Code Example supports both EPC2 and EPC4 devices. Default configurations is set for EPC2 device. To configure example for EPC4 device. Update define **PSE84_EPC2=1** to **PSE84_EPC2=0** in `<CE_dir/proj_cm33_s/Makefile> `

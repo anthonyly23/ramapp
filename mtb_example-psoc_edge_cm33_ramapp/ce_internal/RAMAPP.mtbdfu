@@ -1,0 +1,33 @@
+{
+  "APPInfo": {
+    "msg": "This is APP Info section",
+    "File Version": "0x1",
+    "Product Id": "01020304",
+    "Packet Checksum Type": "0x0"
+  },
+  "commands": [
+    {
+        "msg": "Input Hex file to .mtbdfu file, update to abosolute path to project hex",
+        "dataFile": "app_combined_ram.hex",
+        "commandSet":[
+            {
+                "msg": "Command Id : 37 Send Data, used to send 16 bytes of data with each command repeated 32 times ",
+                "cmdId":"0x37",
+                "dataLength":"0x10",
+                "repeat":"0x20" 
+            },
+            {
+                "msg": "Command Id : 49 Program Data, used to send address, checksum of data for prgramming a memory row. ",
+                "cmdId": "0x49",
+                "dataLength": "0x08"
+            }
+         ],
+        "repeat":"EoF",
+        "flashRowLength":"0x200" 
+    },
+    {
+      "msg": "Custom Command : To schedule execution of CM33 RAM APP by Extended Boot",
+      "cmdId": "0x50"
+    }
+  ]
+}
